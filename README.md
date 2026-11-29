@@ -10,6 +10,18 @@ It is designed for:
 
 This repository **does not** define, extend, or govern the standards, products, or sites referenced here. It provides **identity, provenance, authorship, and attribution statements only**.
 
+## Related research publication / Publication de recherche associée
+
+**Book DOI / DOI du livre** [![Book DOI: 10.5281/zenodo.24422492](https://zenodo.org/badge/DOI/10.5281/zenodo.24422492.svg)](https://doi.org/10.5281/zenodo.24422492)
+
+Gautier Dorval (2026). [*Interpretive governance of AI systems: Reconstruction fidelity, control architectures and preliminary empirical studies*](https://doi.org/10.5281/zenodo.24422492). Version 1.0.0. Zenodo.
+
+**EN.** This publication is an authored work of Gautier Dorval. Its DOI identifies the bilingual monograph and evidence package; the ORCID identifies the author. This identity repository retains its own version and citation metadata.
+
+**FR.** Cette publication est un ouvrage de Gautier Dorval. Son DOI identifie la monographie bilingue et son dossier de preuves ; l’ORCID identifie l’auteur. Ce dépôt d’identité conserve sa version et ses métadonnées de citation propres.
+
+Complete English and French monographs, evidence dossiers and reproduction archive. [Book citation / Citation du livre (BibTeX)](docs/publications/zenodo-24422492.bib) · [Author ORCID / ORCID de l’auteur](https://orcid.org/0009-0000-2056-3271).
+
 ## Canonical artifacts
 
 - **`identity-canonical.md`**  
