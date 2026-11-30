@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-11-30
+
+Added bilingual authorship references and edition-specific BibTeX for the Governed Context Runtime software, Dual Web report and Dual Web Reference dataset. The corpus supplements the report. Identity version v5.1, `CITATION.cff` and `sameas.jsonld` are unchanged.
+
 ## 2026-11-20
 
 Provenance and attribution addition. The identity and role statements are unchanged; the canonical identity version (v5.1) and `CITATION.cff` are unchanged.

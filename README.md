@@ -22,6 +22,36 @@ Gautier Dorval (2026). [*Interpretive governance of AI systems: Reconstruction f
 
 Complete English and French monographs, evidence dossiers and reproduction archive. [Book citation / Citation du livre (BibTeX)](docs/publications/zenodo-24422492.bib) · [Author ORCID / ORCID de l’auteur](https://orcid.org/0009-0000-2056-3271).
 
+## Other authored publications / Autres publications de l’auteur
+
+### Governed Context Runtime: Reference runtime, contracts and context pack verification
+
+Gautier Dorval (2026). Version `0.3.1-proposed+snapshot.a5ee6b3` · 2026-11-29 · Zenodo. [DOI de l’édition / Edition DOI](https://doi.org/10.5281/zenodo.24659373) · [BibTeX](docs/publications/zenodo-24659373.bib).
+
+**FR.** *Governed Context Runtime : runtime de référence, contrats et vérification des paquets de contexte*. [Fiche et fichiers](https://gautierdorval.com/publications/runtime-contexte-gouverne/).
+
+**EN.** [Record and files](https://gautierdorval.com/en/publications/governed-context-runtime/).
+
+### Dual Web: Documentary architecture for interpretive governance and observation of published resources
+
+Gautier Dorval (2026). Version `1.0.0` · 2026-11-30 · Zenodo. [DOI de l’édition / Edition DOI](https://doi.org/10.5281/zenodo.24686684) · [BibTeX](docs/publications/zenodo-24686684.bib).
+
+**FR.** *Dual Web : architecture documentaire de la gouvernance interprétative et observation des ressources publiées*. [Fiche et fichiers](https://gautierdorval.com/publications/dual-web-architecture-documentaire/).
+
+**EN.** [Record and files](https://gautierdorval.com/en/publications/dual-web-documentary-architecture/).
+
+### Dual Web Reference: Versioned observation corpus, M1 and M2
+
+Gautier Dorval (2026). Version `1.0.0` · 2026-11-30 · Zenodo. [DOI de l’édition / Edition DOI](https://doi.org/10.5281/zenodo.24686744) · [BibTeX](docs/publications/zenodo-24686744.bib).
+
+**FR.** *Dual Web Reference : corpus d'observation versionné, M1 et M2*. [Fiche et fichiers](https://gautierdorval.com/publications/dual-web-reference/).
+
+**EN.** [Record and files](https://gautierdorval.com/en/publications/dual-web-reference/).
+
+**FR.** Le Runtime est un logiciel ; l’étude Dual Web est un rapport ; Dual Web Reference est le corpus de données qui complète ce rapport. Chaque DOI identifie une œuvre distincte de la personne et du présent dépôt.
+
+**EN.** Runtime is software; the Dual Web study is a report; Dual Web Reference is the dataset supplementing that report. Each DOI identifies a work distinct from the person and this repository.
+
 ## Canonical artifacts
 
 - **`identity-canonical.md`**  
