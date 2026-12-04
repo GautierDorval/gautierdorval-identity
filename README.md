@@ -100,3 +100,13 @@ Versions are declared in `identity-canonical.md` and traced in `CHANGELOG.md`. `
 ## License
 
 This repository is licensed under **CC BY-NC-SA 4.0**. See `LICENSE`.
+
+## Published SSA-E doctrinal edition
+
+Gautier Dorval is the author of **SSA-E + A2 + Dual Web doctrine: doctrinal foundations and bounded governance modules**, report version 1.4.0, published on 3 December 2026. The full report is English with a French abstract.
+
+[Edition DOI: 10.5281/zenodo.24789241](https://doi.org/10.5281/zenodo.24789241) · [All versions](https://doi.org/10.5281/zenodo.24789240) · [BibTeX](docs/publications/zenodo-24789241.bib).
+
+[English presentation](https://gautierdorval.com/en/publications/ssa-e-a2-dual-web/) · [Présentation française](https://gautierdorval.com/publications/ssa-e-a2-dual-web/) · [Source v1.4.0 at `944608145eebdfa8ca5e6f1c6aa7a3c0be777886`](https://github.com/GautierDorval/ssa-e-a2-doctrine/tree/944608145eebdfa8ca5e6f1c6aa7a3c0be777886).
+
+This fifth publication is distinct from the person, this identity repository, the monograph, the Runtime software, the Dual Web study and its corpus. Its DOI identifies the archival edition with a companion report, not the author’s identity. CC BY-NC-SA 4.0 applies to the report and original documentation; other works retain their own rights. The source remains in the doctrine repository.
