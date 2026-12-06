@@ -131,8 +131,9 @@
       "isBasedOn": "https://github.com/GautierDorval/interpretive-governance-manifest"
     },
     {
-      "@type": "CreativeWork",
-      "@id": "https://interpretive-seo.org/#definition",
+      "@type": "WebPage",
+      "@id": "https://interpretive-seo.org/definition/#webpage",
+      "about": {"@id": "https://interpretive-seo.org/interpretive-seo.jsonld#interpretive-seo"},
       "name": "Interpretive SEO",
       "url": "https://interpretive-seo.org/definition/",
       "author": {
