@@ -71,7 +71,7 @@ by Gautier Dorval.
 
 ### Interpretive SEO
 
-- Canonical web definition: https://interpretive-seo.org/
+- Specialized definition and public application documentation: https://interpretive-seo.org/definition/
 - Versioned specification: https://github.com/GautierDorval/interpretive-seo
 - Role: Initiator and primary architect
 - Canonical authority: interpretive-seo.org
