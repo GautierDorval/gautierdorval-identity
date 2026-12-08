@@ -17,14 +17,14 @@ Fields of work:
 
 Associated entities:
 - Pagup (distinct professional entity that he founded and operates)
-- InferensLab.org (distinct public doctrinal-research laboratory that he initiated)
+- InferensLab.org (distinct research website that he initiated)
 
 ---
 
 ## Identity statement
 
 Pagup is a distinct firm based in Drummondville, Quebec, Canada. Gautier Dorval is its founder and operator.  
-InferensLab.org is a distinct public doctrinal-research laboratory. Gautier Dorval is its initiator.
+InferensLab.org is a distinct research website. Gautier Dorval is its initiator.
 
 This file defines the **authoritative author identity** for concepts,
 standards, and governance artifacts authored by Gautier Dorval,
@@ -128,15 +128,15 @@ They are not presented here as a common platform.
 
 ## Relationship to InferensLab
 
-InferensLab.org is a distinct public doctrinal-research laboratory.
+InferensLab.org is a distinct research website.
 It publishes bounded programs, preregistered protocols, evidence states
 and machine-readable governance artifacts.
 
 - Role of Gautier Dorval: initiator.
-- The laboratory's own surfaces declare a founder attribution with its own limits
+- The research website’s own pages declare a founder attribution with its own limits
   (no identity equivalence, no transfer of authorship authority). That declaration belongs to those surfaces.
-- Programs, protocols and evidence states are attributed according to the laboratory's sources.
-  Proximity between this work and the laboratory is not an independent validation of it.
+- Programs, protocols and evidence states are attributed according to the research website’s sources.
+  Proximity between this work and the research website is not an independent validation of it.
 
 The currently active public surface is **https://inferenslab.org/**.
 No claim is made here that **inferenslab.com** is an active public front.
@@ -190,6 +190,10 @@ For multisite authority allocation, prefer:
 - https://gautierdorval.com/distributed-authority-map.json
 
 ---
+
+## Interpretive SEO report
+
+Gautier Dorval’s [bilingual Interpretive SEO report, version 1.0.0](https://doi.org/10.5281/zenodo.24950980), applies the specialized definition to documentary cases. The specialized site maintains the [versioned definition](https://interpretive-seo.org/definition/).
 
 ## Canonical references
 

@@ -109,7 +109,7 @@
       "@id": "https://inferenslab.org/#organization",
       "name": "InferensLab",
       "url": "https://inferenslab.org/",
-      "description": "Public doctrinal-research laboratory publishing bounded programs, preregistered protocols, evidence states and machine-readable governance. Gautier Dorval is its initiator."
+      "description": "Research website publishing bounded programs, preregistered protocols, evidence states and machine-readable governance. Gautier Dorval is its initiator."
     },
     {
       "@type": "Organization",

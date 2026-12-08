@@ -24,6 +24,14 @@ Complete English and French monographs, evidence dossiers and reproduction archi
 
 ## Other authored publications / Autres publications de l’auteur
 
+**[Interpretive SEO: Source quality, Dual Web and interpretive governance](https://doi.org/10.5281/zenodo.24950980)** · Gautier Dorval · Report 1.0.0 · Zenodo · 2026-12-07.
+
+Gautier Dorval is the author of this bilingual report. The edition DOI identifies one work in two languages.
+
+**SEO interprétatif : qualité des sources, Dual Web et gouvernance interprétative.** Gautier Dorval est l’auteur de ce rapport bilingue. Le DOI d’édition identifie une œuvre publiée en deux langues.
+
+[BibTeX](docs/publications/zenodo-24950980.bib) · [All versions / Toutes les versions](https://doi.org/10.5281/zenodo.24950979).
+
 ### Governed Context Runtime: Reference runtime, contracts and context pack verification
 
 Gautier Dorval (2026). Version `0.3.1-proposed+snapshot.a5ee6b3` · 2026-11-29 · Zenodo. [DOI de l’édition / Edition DOI](https://doi.org/10.5281/zenodo.24659373) · [BibTeX](docs/publications/zenodo-24659373.bib).
