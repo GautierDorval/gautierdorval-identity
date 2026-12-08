@@ -24,6 +24,12 @@ Complete English and French monographs, evidence dossiers and reproduction archi
 
 ## Other authored publications / Autres publications de l’auteur
 
+### The power to admit evidence / Le pouvoir d’admettre les preuves
+
+Gautier Dorval (2026) · Preprint / Prépublication · 1.0.0 · 2026-12-07 · Zenodo. [DOI](https://doi.org/10.5281/zenodo.24907326) · [BibTeX](docs/publications/zenodo-24907326.bib).
+
+[Présentation et manuscrit français](https://gautierdorval.com/publications/le-pouvoir-admettre-les-preuves/) · [English overview and manuscript](https://gautierdorval.com/en/publications/the-power-to-admit-evidence/).
+
 **[Interpretive SEO: Source quality, Dual Web and interpretive governance](https://doi.org/10.5281/zenodo.24950980)** · Gautier Dorval · Report 1.0.0 · Zenodo · 2026-12-07.
 
 Gautier Dorval is the author of this bilingual report. The edition DOI identifies one work in two languages.

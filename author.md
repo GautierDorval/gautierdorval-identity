@@ -195,6 +195,10 @@ For multisite authority allocation, prefer:
 
 Gautier Dorval’s [bilingual Interpretive SEO report, version 1.0.0](https://doi.org/10.5281/zenodo.24950980), applies the specialized definition to documentary cases. The specialized site maintains the [versioned definition](https://interpretive-seo.org/definition/).
 
+## Evidence admission
+
+Gautier Dorval’s bilingual preprint [The power to admit evidence](https://doi.org/10.5281/zenodo.24907326) examines the risks of excluding contradictions and giving excessive weight to dependent sources in documents from his own publishing ecosystem.
+
 ## Canonical references
 
 - Website: https://gautierdorval.com/
