@@ -32,6 +32,12 @@ Gautier Dorval is the author of this bilingual report. The edition DOI identifie
 
 [BibTeX](docs/publications/zenodo-24950980.bib) · [All versions / Toutes les versions](https://doi.org/10.5281/zenodo.24950979).
 
+### The power to admit evidence / Le pouvoir d’admettre les preuves
+
+Gautier Dorval (2026) · Preprint / Prépublication · 1.0.0 · 2026-12-07 · Zenodo. [DOI](https://doi.org/10.5281/zenodo.24907326) · [BibTeX](docs/publications/zenodo-24907326.bib).
+
+[Présentation et manuscrit français](https://gautierdorval.com/publications/le-pouvoir-admettre-les-preuves/) · [English overview and manuscript](https://gautierdorval.com/en/publications/the-power-to-admit-evidence/).
+
 ### Governed Context Runtime: Reference runtime, contracts and context pack verification
 
 Gautier Dorval (2026). Version `0.3.1-proposed+snapshot.a5ee6b3` · 2026-11-29 · Zenodo. [DOI de l’édition / Edition DOI](https://doi.org/10.5281/zenodo.24659373) · [BibTeX](docs/publications/zenodo-24659373.bib).
