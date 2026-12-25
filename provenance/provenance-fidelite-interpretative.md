@@ -22,7 +22,7 @@ Le dépôt source du site gautierdorval.com, `GautierDorval/gautierdorval-site`,
 | Date éditoriale | Valeur inscrite par l’auteur dans les métadonnées du contenu (`date`, `updated`) | La date de mise en ligne ou la date d’un passage précis |
 | Date Git | Date déclarée dans un commit | Une publication : une date Git est déclarative |
 | Trace d’un service tiers | Enregistrement émis par l’intégration de l’hébergeur | Les octets servis sur le domaine canonique |
-| Observation de contenu servi | Récupération datée et conservée du contenu publié | Aucune observation de ce type n’est citée dans ce dossier |
+| Observation de contenu servi | Récupération datée et conservée du contenu publié | Voir les captures de mai et juin 2026 dans la section sur les archives tierces |
 
 ## Traces
 
@@ -71,11 +71,18 @@ L’occurrence ancrée par la trace 1 est l’expression française, dans un art
 
 ## Archives tierces
 
-Ce dossier ne cite aucune capture d’archive tierce, par exemple de la Wayback Machine ou de Common Crawl. La recherche de telles captures n’a pas été menée pour cette version du dossier. L’absence de capture citée ne démontre ni leur absence ni leur existence.
+Complément documentaire du 24 décembre 2026 au dossier du 20 novembre. Les heures sont en UTC. Les liens renvoient à des captures de la Wayback Machine.
+
+- Le [9 mai à 14 h 50 min 38 s](https://web.archive.org/web/20260509145038/https://gautierdorval.com/blogue/cartographies-du-sens/offre-gouvernable/), la cartographie de l’offre gouvernable emploie « fidélité de reconstruction » à propos de la conservation du sens sous compression.
+- Le [15 mai à 8 h 40 min 19 s](https://web.archive.org/web/20260515084019/https://gautierdorval.com/blogue/phenomenes-interpretation/bien-reference-mal-compris/), l’article de la trace 1 contient le passage sur la visibilité et la fidélité cité plus haut.
+- Le 15 juin, les captures de la [définition anglaise à 19 h 55 min 40 s](https://web.archive.org/web/20260615195540/https://gautierdorval.com/en/definitions/interpretive-fidelity/) et de la [définition française à 21 h 50 min 10 s](https://web.archive.org/web/20260615215010/https://gautierdorval.com/definitions/fidelite-interpretative/) permettent de relire les deux pages de la trace 2. La formulation française correspond à l’extrait cité dans ce dossier.
+
+Ces captures rendent le texte consultable hors du dépôt source privé. Le service d’archivage fournit un repère temporel extérieur. Les textes demeurent ceux de l’auteur. Les captures ne datent ni le premier emploi des termes ni la déclaration du lien terminologique entre eux.
 
 ## Conclusion strictement soutenue
 
 - L’expression « fidélité de reconstruction » figure dans une révision de l’article datée par Git du 21 mars 2026.
 - La définition de fidélité interprétative figure à ses chemins actuels dans une révision datée par Git du 9 mai 2026, et l’intégration de l’hébergeur rapporte un déploiement réussi de cette révision le même jour.
 - La relation terminologique explicite est déclarée le 20 novembre 2026.
-- Ces traces n’établissent ni le contenu servi à une date passée, ni la première apparition des expressions, ni une validation indépendante.
+- Les captures des 9 et 15 mai documentent l’emploi public de l’expression française. Celles du 15 juin documentent la définition de la fidélité interprétative dans les deux langues.
+- Ces repères ne suffisent pas à établir une priorité universelle, une première date de diffusion ou une validation indépendante du concept.
