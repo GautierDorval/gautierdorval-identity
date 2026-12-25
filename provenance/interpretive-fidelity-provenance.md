@@ -22,7 +22,7 @@ The source repository of the gautierdorval.com site, `GautierDorval/gautierdorva
 | Editorial date | Value entered by the author in the content metadata (`date`, `updated`) | The date of publication online or the date of a specific passage |
 | Git date | Date declared in a commit | A publication: a Git date is declarative |
 | Third-party service trace | Record issued by the hosting provider's integration | The bytes served on the canonical domain |
-| Observation of served content | Dated and retained retrieval of the published content | No observation of this kind is cited in this record |
+| Observation of served content | Dated and retained retrieval of the published content | See the May and June 2026 captures in the third-party archives section |
 
 ## Traces
 
@@ -71,11 +71,18 @@ The occurrence anchored by trace 1 is the French expression, in a French article
 
 ## Third-party archives
 
-This record cites no third-party archive capture, for example from the Wayback Machine or Common Crawl. No search for such captures was carried out for this version of the record. The absence of a cited capture demonstrates neither their absence nor their existence.
+This 24 December 2026 supplement to the 20 November record uses UTC. The links point to Wayback Machine captures.
+
+- On [9 May at 14:50:38](https://web.archive.org/web/20260509145038/https://gautierdorval.com/blogue/cartographies-du-sens/offre-gouvernable/), the French article on defining an offer uses “fidélité de reconstruction” when discussing how meaning survives compression.
+- On [15 May at 08:40:19](https://web.archive.org/web/20260515084019/https://gautierdorval.com/blogue/phenomenes-interpretation/bien-reference-mal-compris/), the article in trace 1 contains the passage quoted above on visibility and fidelity.
+- On 15 June, the captures of the [English definition at 19:55:40](https://web.archive.org/web/20260615195540/https://gautierdorval.com/en/definitions/interpretive-fidelity/) and the [French definition at 21:50:10](https://web.archive.org/web/20260615215010/https://gautierdorval.com/definitions/fidelite-interpretative/) show both pages identified in trace 2. The English wording matches the excerpt in this record.
+
+These captures make the text accessible outside the private source repository. The archive provides external dates for the author’s own writing. These dates do not establish first use or the date of the terminological declaration.
 
 ## Strictly supported conclusion
 
 - The expression "fidélité de reconstruction" appears in a revision of the article that Git dates 21 March 2026.
 - The interpretive fidelity definition appears at its current paths in a revision that Git dates 9 May 2026, and the hosting provider's integration reports a successful deployment of that revision on the same day.
 - The explicit terminological relationship is declared on 20 November 2026.
-- These traces establish neither the content served on a past date, nor the first appearance of the expressions, nor an independent validation.
+- The 9 and 15 May captures document public use of the French expression. The 15 June captures document the definition of interpretive fidelity in both languages.
+- These records establish neither universal priority nor a first publication date or independent validation of the concept.
